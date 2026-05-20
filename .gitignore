@@ -1,0 +1,16 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+
+data/
+mlruns/
+mlartifacts/
+results/
+*.pth
+*.db
+*.sqlite
+
+.env
+.DS_Store
+Thumbs.db
